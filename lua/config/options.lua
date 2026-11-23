@@ -50,6 +50,7 @@ vim.g.root_spec = { { ".git", "lua", ".jj", "pack.mcmeta" }, "cwd" }
 vim.filetype.add({
 	extension = {
 		mcfunction = "mcfunction",
+		mcdoc = "mcdoc",
 	},
 })
 
