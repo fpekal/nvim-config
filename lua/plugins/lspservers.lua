@@ -28,7 +28,7 @@ return {
 			},
 			spyglassmc_language_server = {
 				cmd = { "spyglassmc-language-server", "--stdio" },
-				filetypes = { "mcfunction" },
+				filetypes = { "mcfunction", "mcdoc", "json", "mcmeta", "snbt" },
 				root_markers = { "pack.mcmeta" },
 			},
 			lua_ls = {
